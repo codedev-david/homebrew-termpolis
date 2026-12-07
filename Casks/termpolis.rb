@@ -1,9 +1,9 @@
 cask "termpolis" do
   arch arm: "-arm64"
 
-  version "1.64.1"
-  sha256 arm:   "5092269acd526196c63b0ce8e9a658eb2e0c6b92792449452c0ca246b26e42eb",
-         intel: "97fdc0c045e3cc7dc2fea3f8eda65160986c0423f00931109e8f420fbf3f165e"
+  version "1.64.2"
+  sha256 arm:   "58192332873a0cd1061358416628f3950ea10237685d124e68b8cdcfaebcf953",
+         intel: "2240f0675de7f31f22f1a4f134a2057a9b1ba6666669e7a313cc202de68b8e4c"
 
   url "https://github.com/codedev-david/termpolis/releases/download/v#{version}/Termpolis-#{version}#{arch}.dmg"
   name "Termpolis"
